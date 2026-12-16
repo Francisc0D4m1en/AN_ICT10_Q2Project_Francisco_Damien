@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q2 Drill 2</title>
+    <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <!--Google Lexend Font-->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap">
+    <!--PyScript-->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.2.2/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.2.2/core.js"></script>
+    <script type="py" src="main.py"></script>
+  
+  <style>
+    img:hover{
+      transform: scale(1.1) rotate(360deg); 
+      transition: transform 0.3s;
+    }   
+  </style>
+</head>
+<body style="background-color: #fdbdf3;">
+  
+
+<nav class="navbar navbar-expand-sm navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img class="rounded-circle" id="image" src="icon3.png" alt="logo" height="50px" width=""></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mynavbar">
+		<ul class="navbar-nav me-auto">
+		<li class="nav-item">
+          <a class="nav-link" href="index.html" target="_self">Club Check</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="page2.html" target="_self" >Halogens</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="page3.html" target="_self" >Club Add</a>
+        </li>
+		<li class="nav-item">
+          <a class="nav-link" href="page4.html" target="_self" >About Me</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="mx-auto w-50 text-center mb-5 mt-5 bg-light p-3 rounded">
+  <h1>Club Member Addition</h1>
+  <img src="img2.jpg" alt="decor" class="img-fluid rounded mb-3" style="width: 150px; height: 150px;">
+  <p class="text-muted fst-italic">"me?"</p>
+  <h6 class="mb-1">Please input the desired details:</h6>
+  <div class="row g-3 mb-3">
+    <div class="md-6">
+      <input type="text" id="user_input" placeholder="Enter First Name" class="form-control">
+    </div>
+    <div class="md-6">
+      <input type="text" id="user_input2" placeholder="Enter Last Name" class="form-control">
+    </div>
+      <button type="button" class="btn btn-success" py-click="applicant_display">Insert</button>   
+    <div id="output" class="align-middle mx-auto w-50 text-center bg-light p-3 rounded" style="display: none;"></div>
+  </div>
+
+    
+</body>
+</html>
